@@ -65,7 +65,7 @@ Publish the approved tickets. **How** depends on the tracker `/setup-matt-pocock
 
 Work the **frontier**: any ticket whose blockers are all done. For a purely linear chain that means top to bottom.
 
-When Linear manages the tickets, keep newly published tickets in `Backlog`.
+When Linear manages the tickets, keep newly published tickets in `Backlog` and set their's priority to `Medium`.
 
 <local-ticket-template>
 
